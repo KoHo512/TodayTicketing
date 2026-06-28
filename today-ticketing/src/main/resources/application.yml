@@ -1,5 +1,13 @@
 spring:
   application:
     name: today-ticketing
+
   profiles:
     active: local
+
+  thymeleaf:
+    cache: false
+
+mybatis:
+  mapper-locations: classpath:/mapper/**/*.xml
+  type-aliases-package: com.koho.todayticketing.domain
