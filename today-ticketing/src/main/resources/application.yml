@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: today-ticketing
+  profiles:
+    active: local
